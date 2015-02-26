@@ -18,3 +18,5 @@ test/version_tmp
 tmp
 .idea/
 log/
+config.bat
+node_modules
